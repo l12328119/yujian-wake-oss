@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yujian-wake"
+version = "0.1.0"
+description = "Privacy-first Heartbeat + Planner primitives for conversational agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["heartbeat", "agent", "scheduler", "chatgpt", "mcp"]
+
+[project.scripts]
+yujian-wake = "yujian_wake.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
